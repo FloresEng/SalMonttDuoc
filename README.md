@@ -16,6 +16,9 @@ El proyecto está hecho en base una problemática perteneciente a una empresa pr
 ├── app/         # Clase principal con el método main
 ├── model/       # Clases de dominio (Direccion, Persona, Empleado.)
 
+¡¡IMPORTANTE!!
+
+Código en git se encuentra en master branch *NO* en main branch
 
 ⚙️ Instrucciones para clonar y ejecutar el proyecto
 
